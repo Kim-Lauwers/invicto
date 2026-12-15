@@ -12,68 +12,42 @@ layout = "generic"
 
 Een weekoverzicht kan u [hier](/trainingen) vinden.
 
+**Kerstvakantie:** vanaf dinsdag 22 december zijn er tijdens de vakantie geen kinder- of jeugdtrainingen op dinsdag, donderdag of zaterdag.
+
 | Dag | Datum            | Tijd            | Activiteit                                                                                               |
 |:----|:-----------------|:----------------|:---------------------------------------------------------------------------------------------------------|
-| Za  | 17 Oktober 2026   | 09:30 tot 10:30 | [Jeugd 10-14 jaar / Grappling](/jeugd)         |
-| Za  | 17 Oktober 2026   | 10:30 tot 12:00 | [No-Gi / Grappling](/grappling)                |
-| Di  | 20 Oktober 2026   | 18:00 tot 18:45 | [Jeugd 6-10 jaar](/jeugd)                      |
-| Di  | 20 Oktober 2026   | 18:45 tot 19:30 | [Jeugd 10-14 jaar](/jeugd)                     |
-| Di  | 20 Oktober 2026   | 19:30 tot 20:00 | [Ju-Jitsu - Takedowns Gi](/fighting)           |
-| Di  | 20 Oktober 2026   | 20:00 tot 21:30 | [Brazilian Ju-Jitsu (BJJ)](/bjj)               |
-| Do  | 22 Oktober 2026   | 18:00 tot 18:45 | [Jeugd 6-10 jaar](/jeugd)                      |
-| Do  | 22 Oktober 2026   | 18:45 tot 19:30 | [Jeugd 10-14 jaar](/jeugd)                     |
-| Do  | 22 Oktober 2026   | 19:30 tot 20:00 | [Ju-Jitsu - Takedowns No-Gi](/fighting)        |
-| Do  | 22 Oktober 2026   | 20:00 tot 21:30 | [No-Gi / Grappling](/grappling)                |
-| Za  | 24 Oktober 2026   | 09:30 tot 10:30 | [Jeugd 10-14 jaar / Grappling](/jeugd)         |
-| Za  | 24 Oktober 2026   | 10:30 tot 12:00 | [No-Gi / Grappling](/grappling)                |
-| Di  | 27 Oktober 2026   | 18:00 tot 18:45 | [Jeugd 6-10 jaar](/jeugd)                      |
-| Di  | 27 Oktober 2026   | 18:45 tot 19:30 | [Jeugd 10-14 jaar](/jeugd)                     |
-| Di  | 27 Oktober 2026   | 19:30 tot 20:00 | [Ju-Jitsu - Takedowns Gi](/fighting)           |
-| Di  | 27 Oktober 2026   | 20:00 tot 21:30 | [Brazilian Ju-Jitsu (BJJ)](/bjj)               |
-| Do  | 29 Oktober 2026   | 18:00 tot 18:45 | [Jeugd 6-10 jaar](/jeugd)                      |
-| Do  | 29 Oktober 2026   | 18:45 tot 19:30 | [Jeugd 10-14 jaar](/jeugd)                     |
-| Do  | 29 Oktober 2026   | 19:30 tot 20:00 | [Ju-Jitsu - Takedowns No-Gi](/fighting)        |
-| Do  | 29 Oktober 2026   | 20:00 tot 21:30 | [No-Gi / Grappling](/grappling)                |
-| Za  | 31 Oktober 2026   | 09:30 tot 10:30 | [Jeugd 10-14 jaar / Grappling](/jeugd)         |
-| Za  | 31 Oktober 2026   | 10:30 tot 12:00 | [No-Gi / Grappling](/grappling)                |
-| Di  | 03 November 2026 | 18:30 tot 19:30 | 🎃 [Halloween training - Alle jeugdgroepen samen](/jeugd) (verkleden toegestaan) |
-| Di  | 03 November 2026 | 19:30 tot 20:00 | 🎃 [Halloween training - Ju-Jitsu - Takedowns Gi](/fighting)  (verkleden toegestaan) |
-| Di  | 03 November 2026 | 20:00 tot 21:30 | 🎃 [Halloween training - Volwassenen](/bjj) (verkleden toegestaan)              |
-| Do  | 05 November 2026 | 18:30 tot 19:30 | [Alle jeugdgroepen samen](/jeugd)              |
-| Do  | 05 November 2026 | 19:30 tot 20:00 | [Ju-Jitsu - Takedowns No-Gi](/fighting)        |
-| Do  | 05 November 2026 | 20:00 tot 21:30 | [No-Gi / Grappling](/grappling)                |
-| Za  | 07 November 2026 | 09:30 tot 10:30 | [Jeugd 10-14 jaar / Grappling](/jeugd)         |
-| Za  | 07 November 2026 | 10:30 tot 12:00 | [No-Gi / Grappling](/grappling)                |
-| Di  | 10 November 2026 | 18:00 tot 18:45 | [Jeugd 6-10 jaar](/jeugd)                      |
-| Di  | 10 November 2026 | 18:45 tot 19:30 | [Jeugd 10-14 jaar](/jeugd)                     |
-| Di  | 10 November 2026 | 19:30 tot 20:00 | [Ju-Jitsu - Takedowns Gi](/fighting)           |
-| Di  | 10 November 2026 | 20:00 tot 21:30 | [Brazilian Ju-Jitsu (BJJ)](/bjj)               |
-| Do  | 12 November 2026 | 18:00 tot 18:45 | [Jeugd 6-10 jaar](/jeugd)                      |
-| Do  | 12 November 2026 | 18:45 tot 19:30 | [Jeugd 10-14 jaar](/jeugd)                     |
-| Do  | 12 November 2026 | 19:30 tot 20:00 | [Ju-Jitsu - Takedowns No-Gi](/fighting)        |
-| Do  | 12 November 2026 | 20:00 tot 21:30 | [No-Gi / Grappling](/grappling)                |
-| Za  | 14 November 2026 | 09:30 tot 10:30 | [Jeugd 10-14 jaar / Grappling](/jeugd)         |
-| Za  | 14 November 2026 | 10:30 tot 12:00 | [No-Gi / Grappling](/grappling)                |
-| Di  | 17 November 2026 | 18:00 tot 18:45 | [Jeugd 6-10 jaar](/jeugd)                      |
-| Di  | 17 November 2026 | 18:45 tot 19:30 | [Jeugd 10-14 jaar](/jeugd)                     |
-| Di  | 17 November 2026 | 19:30 tot 20:00 | [Ju-Jitsu - Takedowns Gi](/fighting)           |
-| Di  | 17 November 2026 | 20:00 tot 21:30 | [Brazilian Ju-Jitsu (BJJ)](/bjj)               |
-| Do  | 19 November 2026 | 18:00 tot 18:45 | [Jeugd 6-10 jaar](/jeugd)                      |
-| Do  | 19 November 2026 | 18:45 tot 19:30 | [Jeugd 10-14 jaar](/jeugd)                     |
-| Do  | 19 November 2026 | 19:30 tot 20:00 | [Ju-Jitsu - Takedowns No-Gi](/fighting)        |
-| Do  | 19 November 2026 | 20:00 tot 21:30 | [No-Gi / Grappling](/grappling)                |
-| Za  | 21 November 2026 | 09:30 tot 10:30 | [Jeugd 10-14 jaar / Grappling](/jeugd)         |
-| Za  | 21 November 2026 | 10:30 tot 12:00 | [No-Gi / Grappling](/grappling)                |
-| Di  | 24 November 2026 | 18:00 tot 18:45 | [Jeugd 6-10 jaar](/jeugd)                      |
-| Di  | 24 November 2026 | 18:45 tot 19:30 | [Jeugd 10-14 jaar](/jeugd)                     |
-| Di  | 24 November 2026 | 19:30 tot 20:00 | [Ju-Jitsu - Takedowns Gi](/fighting)           |
-| Di  | 24 November 2026 | 20:00 tot 21:30 | [Brazilian Ju-Jitsu (BJJ)](/bjj)               |
-| Do  | 26 November 2026 | 18:00 tot 18:45 | [Jeugd 6-10 jaar](/jeugd)                      |
-| Do  | 26 November 2026 | 18:45 tot 19:30 | [Jeugd 10-14 jaar](/jeugd)                     |
-| Do  | 26 November 2026 | 19:30 tot 20:00 | [Ju-Jitsu - Takedowns No-Gi](/fighting)        |
-| Do  | 26 November 2026 | 20:00 tot 21:30 | [No-Gi / Grappling](/grappling)                |
-| Za  | 28 November 2026 | 09:30 tot 10:30 | [Jeugd 10-14 jaar / Grappling](/jeugd)         |
-| Za  | 28 November 2026 | 10:30 tot 12:00 | [No-Gi / Grappling](/grappling)                |
+| Di  | 01 December 2026 | 18:00 tot 18:45 | [Jeugd 6-10 jaar](/jeugd)                      |
+| Di  | 01 December 2026 | 18:45 tot 19:30 | [Jeugd 10-14 jaar](/jeugd)                     |
+| Di  | 01 December 2026 | 19:30 tot 20:00 | [Ju-Jitsu - Takedowns Gi](/fighting)           |
+| Di  | 01 December 2026 | 20:00 tot 21:30 | [Brazilian Ju-Jitsu (BJJ)](/bjj)               |
+| Do  | 03 December 2026 | 18:00 tot 18:45 | [Jeugd 6-10 jaar](/jeugd)                      |
+| Do  | 03 December 2026 | 18:45 tot 19:30 | [Jeugd 10-14 jaar](/jeugd)                     |
+| Do  | 03 December 2026 | 19:30 tot 20:00 | [Ju-Jitsu - Takedowns No-Gi](/fighting)        |
+| Do  | 03 December 2026 | 20:00 tot 21:30 | [No-Gi / Grappling](/grappling)                |
+| Za  | 05 December 2026 | 09:30 tot 10:30 | [Jeugd 10-14 jaar / Grappling](/jeugd)         |
+| Za  | 05 December 2026 | 10:30 tot 12:00 | [No-Gi / Grappling](/grappling)                |
+| Di  | 08 December 2026 | 18:00 tot 18:45 | [Jeugd 6-10 jaar](/jeugd)                      |
+| Di  | 08 December 2026 | 18:45 tot 19:30 | [Jeugd 10-14 jaar](/jeugd)                     |
+| Di  | 08 December 2026 | 19:30 tot 20:00 | [Ju-Jitsu - Takedowns Gi](/fighting)           |
+| Di  | 08 December 2026 | 20:00 tot 21:30 | [Brazilian Ju-Jitsu (BJJ)](/bjj)               |
+| Do  | 10 December 2026 | 18:00 tot 18:45 | [Jeugd 6-10 jaar](/jeugd)                      |
+| Do  | 10 December 2026 | 18:45 tot 19:30 | [Jeugd 10-14 jaar](/jeugd)                     |
+| Do  | 10 December 2026 | 19:30 tot 20:00 | [Ju-Jitsu - Takedowns No-Gi](/fighting)        |
+| Do  | 10 December 2026 | 20:00 tot 21:30 | [No-Gi / Grappling](/grappling)                |
+| Za  | 12 December 2026 | 09:30 tot 10:30 | [Jeugd 10-14 jaar / Grappling](/jeugd)         |
+| Za  | 12 December 2026 | 10:30 tot 12:00 | [No-Gi / Grappling](/grappling)                |
+| Di  | 15 December 2026 | 18:00 tot 18:45 | [Jeugd 6-10 jaar](/jeugd)                      |
+| Di  | 15 December 2026 | 18:45 tot 19:30 | [Jeugd 10-14 jaar](/jeugd)                     |
+| Di  | 15 December 2026 | 19:30 tot 20:00 | [Ju-Jitsu - Takedowns Gi](/fighting)           |
+| Di  | 15 December 2026 | 20:00 tot 21:30 | [Brazilian Ju-Jitsu (BJJ)](/bjj)               |
+| Do  | 17 December 2026 | 18:00 tot 18:45 | [Jeugd 6-10 jaar](/jeugd)                      |
+| Do  | 17 December 2026 | 18:45 tot 19:30 | [Jeugd 10-14 jaar](/jeugd)                     |
+| Do  | 17 December 2026 | 19:30 tot 20:00 | [Ju-Jitsu - Takedowns No-Gi](/fighting)        |
+| Do  | 17 December 2026 | 20:00 tot 21:30 | [No-Gi / Grappling](/grappling)                |
+| Za  | 19 December 2026 | 09:30 tot 10:30 | [Jeugd 10-14 jaar / Grappling](/jeugd)         |
+| Za  | 19 December 2026 | 10:30 tot 12:00 | [No-Gi / Grappling](/grappling)                |
+| Di  | 22 December 2026 | 19:30 tot 20:00 | [Ju-Jitsu - Takedowns Gi](/fighting)           |
+| Di  | 22 December 2026 | 20:00 tot 21:30 | [Brazilian Ju-Jitsu (BJJ)](/bjj)               |
 | Do  | 24 December 2026 |                 | Sporthal gesloten                                                                                        |
 | Za  | 26 December 2026 |                 | Sporthal gesloten                                                                                        |
 | Di  | 29 December 2026 |                 | Sporthal gesloten                                                                                        |
