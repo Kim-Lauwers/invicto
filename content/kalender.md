@@ -12,6 +12,8 @@ layout = "generic"
 
 Een weekoverzicht kan u [hier](/trainingen) vinden.
 
+**Kerstvakantie:** vanaf dinsdag 22 december zijn er tijdens de vakantie geen kinder- of jeugdtrainingen op dinsdag, donderdag of zaterdag.
+
 | Dag | Datum            | Tijd            | Activiteit                                                                                               |
 |:----|:-----------------|:----------------|:---------------------------------------------------------------------------------------------------------|
 | Di  | 01 December 2026 | 18:00 tot 18:45 | [Jeugd 6-10 jaar](/jeugd)                      |
@@ -44,8 +46,6 @@ Een weekoverzicht kan u [hier](/trainingen) vinden.
 | Do  | 17 December 2026 | 20:00 tot 21:30 | [No-Gi / Grappling](/grappling)                |
 | Za  | 19 December 2026 | 09:30 tot 10:30 | [Jeugd 10-14 jaar / Grappling](/jeugd)         |
 | Za  | 19 December 2026 | 10:30 tot 12:00 | [No-Gi / Grappling](/grappling)                |
-| Di  | 22 December 2026 | 18:00 tot 18:45 | [Jeugd 6-10 jaar](/jeugd)                      |
-| Di  | 22 December 2026 | 18:45 tot 19:30 | [Jeugd 10-14 jaar](/jeugd)                     |
 | Di  | 22 December 2026 | 19:30 tot 20:00 | [Ju-Jitsu - Takedowns Gi](/fighting)           |
 | Di  | 22 December 2026 | 20:00 tot 21:30 | [Brazilian Ju-Jitsu (BJJ)](/bjj)               |
 | Do  | 24 December 2026 |                 | Sporthal gesloten                                                                                        |
